@@ -2,7 +2,7 @@
 
 **As of 30 November 2026** · Consolidated Ind AS · ₹ crore unless stated otherwise
 
-This note supplements the [July 2026 equity research report](Titan_Equity_Research_Case_Study_2026-07-02.pdf).
+For the complete write-up, see the [December 2026 Titan equity research report](Titan_Equity_Research_Report_2026-12-02.pdf).
 
 ## What changed
 
@@ -31,7 +31,7 @@ The equal tail weights and the 50% central weight are judgment calls, not estima
 
 FY27 H2 compares core jewellery, watches, eyewear and other operating revenue with the prior-year second half. Bullion is a separate low-margin line. FY28 and FY29 use prior full-year revenue. The working-capital schedule uses inventory and payable days tied to cost of goods sold and receivable days tied to revenue. The cash-flow roll-forward determines closing cash. The financing schedule draws or repays short-term borrowing to meet an editable cash floor; it does not assume that lending is committed. Interest in forecast periods uses opening debt, gold loans and leases, with a half-year factor for H2 FY27.
 
-Titan's actual cash-flow totals are retained as reported. The forecast keeps gold-loan movements in operating cash flow, consistent with the filing, but forecast operating cash flow also includes finance costs through profit. Don't compare forecast and reported operating cash flow without allowing for that presentation difference. Forecasts do not model future acquisitions, Damas put settlement, material dilution, FX or other comprehensive income. See **Assumptions** for the other simplifications and **Checks** for statement and cash tie-outs.
+Titan's actual cash-flow totals are retained as reported. The forecast keeps gold-loan movements in operating cash flow, consistent with the filing, but forecast operating cash flow also includes finance costs through profit. Don't compare forecast and reported operating cash flow without allowing for that presentation difference. Forecasts do not model future acquisitions, Damas put settlement, material dilution, FX or other comprehensive income. The underlying forecast included statement and cash tie-outs.
 
 ## Sources
 
