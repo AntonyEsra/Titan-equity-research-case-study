@@ -2,7 +2,7 @@
 
 **As of 30 November 2026** · Consolidated Ind AS · ₹ crore unless stated otherwise
 
-[Open the linked Excel workbook](Titan_Financial_Model_2026-11-30.xlsx)
+This note supplements the [July 2026 equity research report](Titan_Equity_Research_Case_Study_2026-07-02.pdf).
 
 ## What changed
 
